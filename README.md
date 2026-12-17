@@ -127,7 +127,7 @@ npm run build
 - **GitHub Pages:** envie o projeto para a branch `main` de um repositório público e ative **Settings > Pages > Source: GitHub Actions**. O workflow [`.github/workflows/deploy-pages.yml`](./.github/workflows/deploy-pages.yml) fará o build, rodará os testes e publicará automaticamente.
 - **Vercel / Netlify:** importe o repositório; o comando de build é `npm run build` e o diretório de saída é `dist`.
 
-- **Endereço do app publicado:** *(preencher após o deploy, ex.: `https://seu-usuario.github.io/agente-financeiro-mcp/`)*
+- **Endereço do app publicado:** https://pedrozef.github.io/agente-financeiro-com-MCP/
 - **Materiais de apoio originais:** [`docs/materiais/`](./docs/materiais/) (`Gui_como _fazer.pdf` e `slides_como_fazer.pdf`).
 
 ---
@@ -137,7 +137,7 @@ npm run build
 - [x] O app avisa permanentemente que os dados são fictícios (`Demonstração · Dados fictícios`).
 - [x] Nenhuma chave, token (`PLAID_CLIENT_ID`, `PLAID_SECRET`, `access_token`) ou senha foi versionada.
 - [x] Todos os arquivos e pastas citados neste `README.md` existem e possuem conteúdo validado.
-- [ ] App publicado e link do repositório público (em minúsculas e sem acento) conferidos antes do envio.
+- [x] App publicado e link do repositório público (em minúsculas e sem acento) conferidos antes do envio.
 
 ---
 
