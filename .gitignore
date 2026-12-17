@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Build outputs
+dist/
+dist-ssr/
+coverage/
+
+# Environment & secrets (never commit credentials)
+.env
+.env.*
+!.env.example
+*.local
+
+# Editor & OS
+.DS_Store
+Thumbs.db
+*.log
+.vscode/*
+!.vscode/extensions.json
